@@ -659,5 +659,35 @@
                 "38eb9cdee0a0b29fd40b06606da409ff7af65359b715615bff70ec285fb00b72"
             ]
         }
+    },
+    "fizzl": {
+        "display_name": "Fizzl",
+        "url": "https://fizzl.eu/concordium",
+        "description": "Fizzl runs an x402 facilitator on Concordium mainnet: AI agents pay for APIs in CCD or PLTs, Fizzl sponsors the transaction fee, and every payment carries a readable JSON memo with an x402 receipt (refunds reference the same receipt). Fizzl’s x402 Doctor checks a seller’s Concordium badge before an agent pays, and the daily x402 Trust Index is anchored on chain from Fizzl’s anchor account.",
+        "mainnet": {
+            "account_addresses": [
+                {
+                    "account_index": 104896,
+                    "account_address": "4HxSuKYFJw4wZaDFt3buyTTX7kogz3SxWTnXwvBDAHbq9poqQJ",
+                    "display_name": "Fizzl: x402 fee sponsor"
+                },
+                {
+                    "account_index": 104899,
+                    "account_address": "3t4YnWTTYwqLNQHcrYvE5bQWtgkfx8gMNwwm1dRbi61ofFURpp",
+                    "display_name": "Fizzl: x402 Trust Index anchor"
+                },
+                {
+                    "account_index": 104940,
+                    "account_address": "3h7BKArA3F2ywwqaPTjifcbjNB7KijVyBJpQtLdMTLrqE1yq1G",
+                    "display_name": "Fizzl: buying agent"
+                },
+                {
+                    "account_index": 104993,
+                    "account_address": "3h5FxEBUs4x14GbB7MJDyQ1An12Lr7d74EkqAGsnUmpkh2vcaG",
+                    "display_name": "Fizzl Pay"
+                }
+            ],
+            "modules": []
+        }
     }
 }

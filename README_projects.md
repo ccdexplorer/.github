@@ -25,6 +25,7 @@ class Addresses:
 class AccountAddress:
     account_index: int
     account_address: str
+    display_name: Optional[str] = None  # own label, shown instead of the project's name
     
 class Module:
     module_ref: str
